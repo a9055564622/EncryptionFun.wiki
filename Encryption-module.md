@@ -2,6 +2,6 @@
 
 所以，在基于对称密钥的安全体系中，AES算法是“安全”的选择。
 
-例如，以下明文就是用aes加密过的了， 7EBYMC9UX2O17AU407APA3LYSQSGDHJR:8DuAJdYLH9ooR0a9GmdwtOS/onEpvv1bsLka2wxj2TCe153qwwgAiq2IeQVCZAjyYIF5bSY+W2W2b/bhJzbMBgj8IsRImLZqIq+VHlcXal6OWDtgozgpc628vv8RWUg1END
+例如，以下明文就是用aes加密过的了， 7EBYMC9UX2O17AU407APA3LYSQSGDHJR:8DuAJdYLH9ooR0a9GmdwtOS/onEpvv1bsLka2wxj2TCe153qwwgAiq2IeQVCZAjyYIF5bSY+W2W2b/bhJzbMBuCebGHF+zhjbVg3Iv2OmZ+Ru0d6QAAdrkxEfT0bvN2hEND
 
 如果没有正确的密钥，想要还原出来的难度是很高的。
